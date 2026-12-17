@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="ogLightBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="55%" stop-color="#F3EFFE"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="ogAccent" x1="96" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogLightBg)"/>
+  <circle cx="1020" cy="120" r="190" fill="#DDD6FE" fill-opacity="0.55"/>
+  <circle cx="1090" cy="480" r="150" fill="#FED7AA" fill-opacity="0.5"/>
+  <circle cx="140" cy="540" r="130" fill="#A7F3D0" fill-opacity="0.45"/>
+
+  <rect x="52" y="52" width="1096" height="526" rx="32" fill="#FFFFFF" fill-opacity="0.88" stroke="#DDD6FE" stroke-width="2"/>
+
+  <rect x="96" y="106" width="76" height="76" rx="20" fill="#7C3AED"/>
+  <text x="134" y="154" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF">NJ</text>
+  <circle cx="164" cy="116" r="7" fill="#F43F5E" stroke="#FFFFFF" stroke-width="2.5"/>
+
+  <text x="96" y="266" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="700" fill="#111827">N. Jerusha</text>
+  <text x="96" y="328" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#6D28D9">Aspiring Software Developer  |  BCA Student</text>
+  <rect x="96" y="364" width="240" height="6" rx="3" fill="url(#ogAccent)"/>
+  <text x="96" y="432" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#374151">Android App Development  •  Full-Stack Web  •  LLM API Integration</text>
+  <text x="96" y="488" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#6B7280">Bengaluru, India  •  Mount Carmel College</text>
+</svg>

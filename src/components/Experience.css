@@ -1,0 +1,89 @@
+.experience-card {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  background: linear-gradient(150deg, #ffffff 0%, #f5fdf9 100%);
+}
+
+.exp-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px 20px;
+}
+
+.exp-title-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.exp-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--mint-tint);
+  color: var(--mint);
+}
+
+.exp-role {
+  font-size: 1.22rem;
+  font-weight: 700;
+}
+
+.exp-audience {
+  margin-top: 4px;
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+}
+
+.exp-duration {
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--purple);
+  background: var(--purple-tint);
+}
+
+.exp-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.exp-chip {
+  padding: 6px 13px;
+  border-radius: 10px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  background: #ffffff;
+  border: 1px solid rgba(4, 120, 87, 0.18);
+  color: var(--mint);
+}
+
+.exp-note {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--purple);
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+}
+
+.exp-note-label {
+  color: var(--text-primary);
+}
+
+@media (max-width: 600px) {
+  .experience-card {
+    padding: 22px;
+  }
+}

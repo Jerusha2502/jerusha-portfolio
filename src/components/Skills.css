@@ -1,0 +1,132 @@
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.skill-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top-width: 4px;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+}
+
+.tone-purple {
+  border-top-color: var(--purple-bright);
+  background: linear-gradient(180deg, #faf7ff 0%, #ffffff 38%);
+}
+
+.tone-blue {
+  border-top-color: var(--blue-bright);
+  background: linear-gradient(180deg, #f3f8ff 0%, #ffffff 38%);
+}
+
+.tone-mint {
+  border-top-color: var(--mint-bright);
+  background: linear-gradient(180deg, #effcf6 0%, #ffffff 38%);
+}
+
+.tone-coral {
+  border-top-color: var(--coral);
+  background: linear-gradient(180deg, #fff3f5 0%, #ffffff 38%);
+}
+
+.tone-lavender {
+  border-top-color: #8b5cf6;
+  background: linear-gradient(180deg, #f5f3ff 0%, #ffffff 38%);
+}
+
+.tone-peach {
+  border-top-color: var(--peach-bright);
+  background: linear-gradient(180deg, #fff7ee 0%, #ffffff 38%);
+}
+
+.skill-card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.skill-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--purple);
+}
+
+.tone-blue .skill-dot {
+  background: var(--blue);
+}
+
+.tone-mint .skill-dot {
+  background: var(--mint-bright);
+}
+
+.tone-coral .skill-dot {
+  background: var(--coral);
+}
+
+.tone-peach .skill-dot {
+  background: var(--peach-bright);
+}
+
+.skill-card-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.skill-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border-radius: 11px;
+  background: #ffffff;
+  border: 1px solid rgba(17, 24, 39, 0.1);
+  box-shadow: 0 2px 6px -2px rgba(17, 24, 39, 0.06);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.skill-chip:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.skill-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.skill-sublabel {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+@media (max-width: 960px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
